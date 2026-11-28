@@ -1,6 +1,6 @@
 {
   "season_name": "2026-27 NA3HL",
-  "last_updated": "2026-11-28T18:43:01.462255+00:00",
+  "last_updated": "2026-11-28T23:23:50.895830+00:00",
   "skaters": [
     {
       "name": "Brayden Myers",
@@ -8,12 +8,12 @@
       "pos": "F",
       "GP": 21,
       "G": 13,
-      "A": 9,
-      "PTS": 22,
+      "A": 10,
+      "PTS": 23,
       "PIM": 14,
       "PPG": 2,
       "GWG": 2,
-      "PTSPG": 1.05
+      "PTSPG": 1.1
     },
     {
       "name": "Jackson Schroeder",
@@ -29,6 +29,19 @@
       "PTSPG": 1.46
     },
     {
+      "name": "Maksim Salienko",
+      "jersey": "28",
+      "pos": "F",
+      "GP": 19,
+      "G": 7,
+      "A": 12,
+      "PTS": 19,
+      "PIM": 18,
+      "PPG": 3,
+      "GWG": 3,
+      "PTSPG": 1
+    },
+    {
       "name": "Jackson Maddock",
       "jersey": "27",
       "pos": "F",
@@ -42,17 +55,17 @@
       "PTSPG": 1
     },
     {
-      "name": "Maksim Salienko",
-      "jersey": "28",
-      "pos": "F",
-      "GP": 19,
-      "G": 6,
-      "A": 12,
-      "PTS": 18,
-      "PIM": 18,
+      "name": "Gabe Field",
+      "jersey": "6",
+      "pos": "D",
+      "GP": 20,
+      "G": 2,
+      "A": 15,
+      "PTS": 17,
+      "PIM": 21,
       "PPG": 2,
-      "GWG": 3,
-      "PTSPG": 0.95
+      "GWG": 1,
+      "PTSPG": 0.85
     },
     {
       "name": "Joel Anderson",
@@ -66,19 +79,6 @@
       "PPG": 2,
       "GWG": 0,
       "PTSPG": 0.94
-    },
-    {
-      "name": "Gabe Field",
-      "jersey": "6",
-      "pos": "D",
-      "GP": 20,
-      "G": 2,
-      "A": 14,
-      "PTS": 16,
-      "PIM": 21,
-      "PPG": 2,
-      "GWG": 1,
-      "PTSPG": 0.8
     },
     {
       "name": "Brady Schutte",
@@ -172,19 +172,6 @@
       "PTSPG": 0.38
     },
     {
-      "name": "Michael Wolfenberg",
-      "jersey": "23",
-      "pos": "F",
-      "GP": 18,
-      "G": 2,
-      "A": 6,
-      "PTS": 8,
-      "PIM": 34,
-      "PPG": 1,
-      "GWG": 0,
-      "PTSPG": 0.44
-    },
-    {
       "name": "Sean Hall",
       "jersey": "11",
       "pos": "D",
@@ -196,6 +183,19 @@
       "PPG": 0,
       "GWG": 0,
       "PTSPG": 0.33
+    },
+    {
+      "name": "Michael Wolfenberg",
+      "jersey": "23",
+      "pos": "F",
+      "GP": 18,
+      "G": 1,
+      "A": 6,
+      "PTS": 7,
+      "PIM": 34,
+      "PPG": 0,
+      "GWG": 0,
+      "PTSPG": 0.39
     },
     {
       "name": "Frank Goodman",
@@ -250,6 +250,19 @@
       "PTSPG": 0.67
     },
     {
+      "name": "Cooper Depuydt",
+      "jersey": "21",
+      "pos": "F",
+      "GP": 1,
+      "G": 0,
+      "A": 2,
+      "PTS": 2,
+      "PIM": 0,
+      "PPG": 0,
+      "GWG": 0,
+      "PTSPG": 2
+    },
+    {
       "name": "Colton Knutsen",
       "jersey": "4",
       "pos": "D",
@@ -261,19 +274,6 @@
       "PPG": 0,
       "GWG": 0,
       "PTSPG": 0.14
-    },
-    {
-      "name": "Cooper Depuydt",
-      "jersey": "21",
-      "pos": "F",
-      "GP": 1,
-      "G": 0,
-      "A": 1,
-      "PTS": 1,
-      "PIM": 0,
-      "PPG": 0,
-      "GWG": 0,
-      "PTSPG": 1
     }
   ],
   "goalies": [
