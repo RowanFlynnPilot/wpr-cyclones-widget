@@ -1,6 +1,6 @@
 {
   "season_name": "2026-27 NA3HL",
-  "last_updated": "2026-11-30T00:55:28.055750+00:00",
+  "last_updated": "2026-11-30T04:53:21.904260+00:00",
   "skaters": [
     {
       "name": "Brayden Myers",
@@ -16,6 +16,19 @@
       "PTSPG": 1.05
     },
     {
+      "name": "Jackson Maddock",
+      "jersey": "27",
+      "pos": "F",
+      "GP": 19,
+      "G": 7,
+      "A": 14,
+      "PTS": 21,
+      "PIM": 6,
+      "PPG": 2,
+      "GWG": 1,
+      "PTSPG": 1.11
+    },
+    {
       "name": "Maksim Salienko",
       "jersey": "28",
       "pos": "F",
@@ -27,19 +40,6 @@
       "PPG": 3,
       "GWG": 3,
       "PTSPG": 1
-    },
-    {
-      "name": "Jackson Maddock",
-      "jersey": "27",
-      "pos": "F",
-      "GP": 19,
-      "G": 7,
-      "A": 13,
-      "PTS": 20,
-      "PIM": 6,
-      "PPG": 2,
-      "GWG": 1,
-      "PTSPG": 1.05
     },
     {
       "name": "Jackson Schroeder",
@@ -60,12 +60,12 @@
       "pos": "D",
       "GP": 21,
       "G": 2,
-      "A": 16,
-      "PTS": 18,
+      "A": 17,
+      "PTS": 19,
       "PIM": 21,
       "PPG": 2,
       "GWG": 1,
-      "PTSPG": 0.86
+      "PTSPG": 0.9
     },
     {
       "name": "Joel Anderson",
@@ -73,12 +73,12 @@
       "pos": "D",
       "GP": 18,
       "G": 5,
-      "A": 12,
-      "PTS": 17,
+      "A": 13,
+      "PTS": 18,
       "PIM": 10,
       "PPG": 2,
       "GWG": 0,
-      "PTSPG": 0.94
+      "PTSPG": 1
     },
     {
       "name": "Brady Schutte",
@@ -107,6 +107,19 @@
       "PTSPG": 0.6
     },
     {
+      "name": "Jacob Maxon",
+      "jersey": "20",
+      "pos": "F",
+      "GP": 22,
+      "G": 7,
+      "A": 4,
+      "PTS": 11,
+      "PIM": 10,
+      "PPG": 4,
+      "GWG": 0,
+      "PTSPG": 0.5
+    },
+    {
       "name": "Nate Spencer",
       "jersey": "24",
       "pos": "F",
@@ -131,19 +144,6 @@
       "PPG": 1,
       "GWG": 0,
       "PTSPG": 0.61
-    },
-    {
-      "name": "Jacob Maxon",
-      "jersey": "20",
-      "pos": "F",
-      "GP": 22,
-      "G": 7,
-      "A": 3,
-      "PTS": 10,
-      "PIM": 10,
-      "PPG": 4,
-      "GWG": 0,
-      "PTSPG": 0.45
     },
     {
       "name": "Alec Mellon",
@@ -229,25 +229,12 @@
       "pos": "F",
       "GP": 2,
       "G": 1,
-      "A": 4,
-      "PTS": 5,
+      "A": 3,
+      "PTS": 4,
       "PIM": 2,
       "PPG": 0,
       "GWG": 0,
-      "PTSPG": 2.5
-    },
-    {
-      "name": "Spencer Bullis",
-      "jersey": "25",
-      "pos": "D",
-      "GP": 4,
-      "G": 0,
-      "A": 3,
-      "PTS": 3,
-      "PIM": 6,
-      "PPG": 0,
-      "GWG": 0,
-      "PTSPG": 0.75
+      "PTSPG": 2
     },
     {
       "name": "Colin Sexton",
@@ -261,6 +248,19 @@
       "PPG": 0,
       "GWG": 0,
       "PTSPG": 0.16
+    },
+    {
+      "name": "Spencer Bullis",
+      "jersey": "25",
+      "pos": "D",
+      "GP": 4,
+      "G": 0,
+      "A": 2,
+      "PTS": 2,
+      "PIM": 6,
+      "PPG": 0,
+      "GWG": 0,
+      "PTSPG": 0.5
     },
     {
       "name": "Colton Knutsen",
