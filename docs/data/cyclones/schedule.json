@@ -1,6 +1,6 @@
 {
   "season": "2026-27 NA3HL",
-  "last_updated": "2026-12-01T12:46:15.562602+00:00",
+  "last_updated": "2026-12-02T08:34:12.591884+00:00",
   "total_games": 44,
   "games": [
     {
@@ -2141,7 +2141,7 @@
       "number": "408",
       "date": "2026-12-05",
       "day": "Sat",
-      "time": "7:00 PM",
+      "time": "7:30 PM",
       "home": false,
       "opponent": "Fox Cities Forge",
       "opponent_abbr": "FCS",
