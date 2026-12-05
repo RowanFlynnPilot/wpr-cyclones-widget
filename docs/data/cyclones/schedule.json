@@ -1,6 +1,6 @@
 {
   "season": "2026-27 NA3HL",
-  "last_updated": "2026-12-04T19:38:30.529821+00:00",
+  "last_updated": "2026-12-05T00:38:54.683201+00:00",
   "total_games": 47,
   "games": [
     {
@@ -2131,10 +2131,50 @@
       "opponent_abbr": "WBD",
       "opponent_logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/6de177ec-1093-4715-383a-cc9dea3b8800/256",
       "location": "Kettle Moraine Ice Center",
-      "status": "scheduled",
-      "status_code": 0,
+      "status": "in_progress",
+      "status_code": 1,
       "game_type": "regular_season",
-      "broadcast": "NATV"
+      "broadcast": "NATV",
+      "our_score": 0,
+      "opponent_score": 0,
+      "overtime": false,
+      "attendance": 0,
+      "us": {
+        "id": 525857,
+        "name": "Wausau Cyclones",
+        "abbr": "WAU",
+        "logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/f9d1a3da-b412-4865-7f58-a9077981a300/256",
+        "goals": 0,
+        "result": "",
+        "periods": {
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "scorers": [],
+        "shots": 0,
+        "pp_goals": 0,
+        "pp_opportunities": 0,
+        "record": "10-10-2-0"
+      },
+      "them": {
+        "id": 525847,
+        "name": "West Bend Power",
+        "abbr": "WBD",
+        "logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/6de177ec-1093-4715-383a-cc9dea3b8800/256",
+        "goals": 0,
+        "result": "",
+        "periods": {
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "scorers": [],
+        "shots": 0,
+        "pp_goals": 0,
+        "pp_opportunities": 0,
+        "record": "17-0-1-1"
+      }
     },
     {
       "id": 2917814,
