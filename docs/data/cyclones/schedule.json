@@ -1,6 +1,6 @@
 {
   "season": "2026-27 NA3HL",
-  "last_updated": "2026-12-06T14:02:49.613675+00:00",
+  "last_updated": "2026-12-06T19:06:31.320787+00:00",
   "total_games": 47,
   "games": [
     {
@@ -2245,7 +2245,7 @@
       "our_score": 4,
       "opponent_score": 2,
       "overtime": false,
-      "attendance": 0,
+      "attendance": 375,
       "us": {
         "id": 525857,
         "name": "Wausau Cyclones",
