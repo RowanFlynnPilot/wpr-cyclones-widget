@@ -1,6 +1,6 @@
 {
   "season": "2026-27 NA3HL",
-  "last_updated": "2026-12-06T19:06:31.320787+00:00",
+  "last_updated": "2026-12-06T23:56:52.511580+00:00",
   "total_games": 47,
   "games": [
     {
@@ -296,7 +296,7 @@
         "shots": 31,
         "pp_goals": 1,
         "pp_opportunities": 4,
-        "record": "5-12-3-0"
+        "record": "6-12-3-0"
       }
     },
     {
@@ -391,7 +391,7 @@
         "shots": 25,
         "pp_goals": 0,
         "pp_opportunities": 1,
-        "record": "5-12-3-0"
+        "record": "6-12-3-0"
       }
     },
     {
@@ -499,7 +499,7 @@
         "shots": 45,
         "pp_goals": 1,
         "pp_opportunities": 2,
-        "record": "15-4-2-2"
+        "record": "15-4-2-3"
       }
     },
     {
@@ -582,7 +582,7 @@
         "shots": 31,
         "pp_goals": 0,
         "pp_opportunities": 5,
-        "record": "15-4-2-2"
+        "record": "15-4-2-3"
       }
     },
     {
@@ -1341,7 +1341,7 @@
         "shots": 29,
         "pp_goals": 0,
         "pp_opportunities": 3,
-        "record": "15-4-2-2"
+        "record": "15-4-2-3"
       }
     },
     {
@@ -1537,7 +1537,7 @@
         "shots": 34,
         "pp_goals": 1,
         "pp_opportunities": 3,
-        "record": "15-4-2-2"
+        "record": "15-4-2-3"
       }
     },
     {
@@ -1848,7 +1848,7 @@
         "shots": 29,
         "pp_goals": 1,
         "pp_opportunities": 3,
-        "record": "5-12-3-0"
+        "record": "6-12-3-0"
       }
     },
     {
@@ -1926,7 +1926,7 @@
         "shots": 19,
         "pp_goals": 1,
         "pp_opportunities": 5,
-        "record": "5-12-3-0"
+        "record": "6-12-3-0"
       }
     },
     {
@@ -2029,7 +2029,7 @@
         "shots": 32,
         "pp_goals": 1,
         "pp_opportunities": 8,
-        "record": "15-4-2-2"
+        "record": "15-4-2-3"
       }
     },
     {
@@ -2117,7 +2117,7 @@
         "shots": 17,
         "pp_goals": 0,
         "pp_opportunities": 4,
-        "record": "15-4-2-2"
+        "record": "15-4-2-3"
       }
     },
     {
