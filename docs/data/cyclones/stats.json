@@ -1,6 +1,6 @@
 {
   "season_name": "2026-27 NA3HL",
-  "last_updated": "2026-12-07T04:57:42.730557+00:00",
+  "last_updated": "2026-12-07T16:36:17.294676+00:00",
   "skaters": [
     {
       "name": "Brayden Myers",
@@ -60,12 +60,12 @@
       "pos": "D",
       "GP": 23,
       "G": 2,
-      "A": 18,
-      "PTS": 20,
+      "A": 19,
+      "PTS": 21,
       "PIM": 25,
       "PPG": 2,
       "GWG": 1,
-      "PTSPG": 0.87
+      "PTSPG": 0.91
     },
     {
       "name": "Joel Anderson",
@@ -73,12 +73,12 @@
       "pos": "D",
       "GP": 20,
       "G": 6,
-      "A": 13,
-      "PTS": 19,
+      "A": 14,
+      "PTS": 20,
       "PIM": 14,
       "PPG": 2,
       "GWG": 0,
-      "PTSPG": 0.95
+      "PTSPG": 1
     },
     {
       "name": "Brady Schutte",
@@ -125,12 +125,12 @@
       "pos": "F",
       "GP": 24,
       "G": 5,
-      "A": 6,
-      "PTS": 11,
+      "A": 7,
+      "PTS": 12,
       "PIM": 14,
       "PPG": 2,
       "GWG": 1,
-      "PTSPG": 0.46
+      "PTSPG": 0.5
     },
     {
       "name": "Alec Mellon",
@@ -151,12 +151,12 @@
       "pos": "F",
       "GP": 24,
       "G": 4,
-      "A": 5,
-      "PTS": 9,
+      "A": 4,
+      "PTS": 8,
       "PIM": 20,
       "PPG": 1,
       "GWG": 0,
-      "PTSPG": 0.38
+      "PTSPG": 0.33
     },
     {
       "name": "Sean Hall",
@@ -164,12 +164,12 @@
       "pos": "D",
       "GP": 23,
       "G": 3,
-      "A": 5,
-      "PTS": 8,
+      "A": 4,
+      "PTS": 7,
       "PIM": 20,
       "PPG": 0,
       "GWG": 0,
-      "PTSPG": 0.35
+      "PTSPG": 0.3
     },
     {
       "name": "Frank Goodman",
