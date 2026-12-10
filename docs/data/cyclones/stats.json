@@ -1,6 +1,6 @@
 {
   "season_name": "2026-27 NA3HL",
-  "last_updated": "2026-12-09T08:20:21.772930+00:00",
+  "last_updated": "2026-12-10T01:21:25.326250+00:00",
   "skaters": [
     {
       "name": "Brayden Myers",
@@ -311,8 +311,8 @@
       "L": 2,
       "OTL": 1,
       "GA": 24,
-      "SA": 181,
-      "SVPCT": 0.867,
+      "SA": 188,
+      "SVPCT": 0.872,
       "GAA": 3.96,
       "SO": 0
     }

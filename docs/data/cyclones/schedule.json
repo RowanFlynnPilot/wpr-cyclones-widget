@@ -1,6 +1,6 @@
 {
   "season": "2026-27 NA3HL",
-  "last_updated": "2026-12-09T08:20:20.910202+00:00",
+  "last_updated": "2026-12-10T01:21:24.471013+00:00",
   "total_games": 47,
   "games": [
     {
@@ -2280,7 +2280,7 @@
             "clock": "01:00"
           }
         ],
-        "shots": 34,
+        "shots": 39,
         "pp_goals": 1,
         "pp_opportunities": 7,
         "record": "11-10-2-1"
@@ -2309,7 +2309,7 @@
             "clock": "05:32"
           }
         ],
-        "shots": 13,
+        "shots": 20,
         "pp_goals": 1,
         "pp_opportunities": 7,
         "record": "2-20-0-0"
