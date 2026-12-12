@@ -1,162 +1,162 @@
 {
   "season_name": "2026-27 NA3HL",
-  "last_updated": "2026-12-11T12:37:01.446770+00:00",
+  "last_updated": "2026-12-12T03:59:58.546468+00:00",
   "skaters": [
     {
       "name": "Brayden Myers",
       "jersey": "22",
       "pos": "F",
-      "GP": 24,
+      "GP": 25,
       "G": 14,
       "A": 11,
       "PTS": 25,
       "PIM": 16,
       "PPG": 2,
       "GWG": 2,
-      "PTSPG": 1.04
+      "PTSPG": 1
     },
     {
       "name": "Jackson Maddock",
       "jersey": "27",
       "pos": "F",
-      "GP": 21,
+      "GP": 22,
       "G": 7,
       "A": 16,
       "PTS": 23,
       "PIM": 8,
       "PPG": 2,
       "GWG": 1,
-      "PTSPG": 1.1
+      "PTSPG": 1.05
     },
     {
       "name": "Jackson Schroeder",
       "jersey": "13",
       "pos": "F",
-      "GP": 16,
+      "GP": 17,
       "G": 10,
       "A": 12,
       "PTS": 22,
       "PIM": 22,
       "PPG": 2,
       "GWG": 1,
-      "PTSPG": 1.38
+      "PTSPG": 1.29
     },
     {
       "name": "Maksim Salienko",
       "jersey": "28",
       "pos": "F",
-      "GP": 22,
+      "GP": 23,
       "G": 8,
       "A": 13,
       "PTS": 21,
       "PIM": 20,
       "PPG": 3,
       "GWG": 3,
-      "PTSPG": 0.95
+      "PTSPG": 0.91
     },
     {
       "name": "Gabe Field",
       "jersey": "6",
       "pos": "D",
-      "GP": 23,
+      "GP": 24,
       "G": 2,
       "A": 19,
       "PTS": 21,
       "PIM": 25,
       "PPG": 2,
       "GWG": 1,
-      "PTSPG": 0.91
+      "PTSPG": 0.88
     },
     {
       "name": "Joel Anderson",
       "jersey": "7",
       "pos": "D",
-      "GP": 20,
+      "GP": 21,
       "G": 6,
       "A": 14,
       "PTS": 20,
       "PIM": 14,
       "PPG": 2,
       "GWG": 0,
-      "PTSPG": 1
+      "PTSPG": 0.95
     },
     {
       "name": "Brady Schutte",
       "jersey": "10",
       "pos": "F",
-      "GP": 24,
+      "GP": 25,
       "G": 8,
       "A": 6,
       "PTS": 14,
       "PIM": 26,
       "PPG": 2,
       "GWG": 2,
-      "PTSPG": 0.58
+      "PTSPG": 0.56
     },
     {
       "name": "Owen Renslow",
       "jersey": "16",
       "pos": "F",
-      "GP": 22,
+      "GP": 23,
       "G": 3,
       "A": 10,
       "PTS": 13,
       "PIM": 16,
       "PPG": 0,
       "GWG": 0,
-      "PTSPG": 0.59
+      "PTSPG": 0.57
     },
     {
       "name": "Jacob Maxon",
       "jersey": "20",
       "pos": "F",
-      "GP": 24,
+      "GP": 25,
       "G": 7,
       "A": 5,
       "PTS": 12,
       "PIM": 10,
       "PPG": 4,
       "GWG": 0,
-      "PTSPG": 0.5
+      "PTSPG": 0.48
     },
     {
       "name": "Nate Spencer",
       "jersey": "24",
       "pos": "F",
-      "GP": 24,
+      "GP": 25,
       "G": 5,
       "A": 7,
       "PTS": 12,
       "PIM": 14,
       "PPG": 2,
       "GWG": 1,
-      "PTSPG": 0.5
+      "PTSPG": 0.48
     },
     {
       "name": "Alec Mellon",
       "jersey": "14",
       "pos": "D",
-      "GP": 22,
+      "GP": 23,
       "G": 6,
       "A": 4,
       "PTS": 10,
       "PIM": 81,
       "PPG": 1,
       "GWG": 0,
-      "PTSPG": 0.45
+      "PTSPG": 0.43
     },
     {
       "name": "Bryton Thaxton",
       "jersey": "15",
       "pos": "F",
-      "GP": 24,
+      "GP": 25,
       "G": 4,
       "A": 4,
       "PTS": 8,
-      "PIM": 20,
+      "PIM": 30,
       "PPG": 1,
       "GWG": 0,
-      "PTSPG": 0.33
+      "PTSPG": 0.32
     },
     {
       "name": "Sean Hall",
@@ -175,79 +175,79 @@
       "name": "Frank Goodman",
       "jersey": "9",
       "pos": "D",
-      "GP": 22,
+      "GP": 23,
       "G": 2,
       "A": 5,
       "PTS": 7,
-      "PIM": 63,
+      "PIM": 67,
       "PPG": 1,
       "GWG": 0,
-      "PTSPG": 0.32
+      "PTSPG": 0.3
     },
     {
       "name": "Michael Wolfenberg",
       "jersey": "23",
       "pos": "F",
-      "GP": 20,
+      "GP": 21,
       "G": 1,
       "A": 6,
       "PTS": 7,
       "PIM": 34,
       "PPG": 0,
       "GWG": 0,
-      "PTSPG": 0.35
+      "PTSPG": 0.33
     },
     {
       "name": "Kaleb Fornetti",
       "jersey": "5",
       "pos": "D",
-      "GP": 18,
+      "GP": 19,
       "G": 1,
       "A": 5,
       "PTS": 6,
-      "PIM": 14,
+      "PIM": 16,
       "PPG": 0,
       "GWG": 0,
-      "PTSPG": 0.33
+      "PTSPG": 0.32
     },
     {
       "name": "Cooper Depuydt",
       "jersey": "21",
       "pos": "F",
-      "GP": 4,
+      "GP": 5,
       "G": 2,
       "A": 3,
       "PTS": 5,
-      "PIM": 2,
+      "PIM": 24,
       "PPG": 0,
       "GWG": 0,
-      "PTSPG": 1.25
+      "PTSPG": 1
     },
     {
       "name": "Spencer Bullis",
       "jersey": "25",
       "pos": "D",
-      "GP": 6,
+      "GP": 7,
       "G": 1,
       "A": 3,
       "PTS": 4,
       "PIM": 6,
       "PPG": 0,
       "GWG": 0,
-      "PTSPG": 0.67
+      "PTSPG": 0.57
     },
     {
       "name": "Colin Sexton",
       "jersey": "12",
       "pos": "D",
-      "GP": 21,
+      "GP": 22,
       "G": 1,
       "A": 3,
       "PTS": 4,
       "PIM": 10,
       "PPG": 0,
       "GWG": 0,
-      "PTSPG": 0.19
+      "PTSPG": 0.18
     },
     {
       "name": "Colton Knutsen",
@@ -266,11 +266,11 @@
       "name": "Mason Ford",
       "jersey": "8",
       "pos": "D",
-      "GP": 4,
+      "GP": 5,
       "G": 0,
       "A": 0,
       "PTS": 0,
-      "PIM": 4,
+      "PIM": 8,
       "PPG": 0,
       "GWG": 0,
       "PTSPG": 0
@@ -293,14 +293,14 @@
     {
       "name": "Parker Nevenhoven",
       "jersey": "33",
-      "GP": 12,
+      "GP": 13,
       "W": 5,
-      "L": 5,
+      "L": 6,
       "OTL": 0,
-      "GA": 39,
-      "SA": 320,
-      "SVPCT": 0.878,
-      "GAA": 3.49,
+      "GA": 42,
+      "SA": 349,
+      "SVPCT": 0.88,
+      "GAA": 3.45,
       "SO": 0
     },
     {
