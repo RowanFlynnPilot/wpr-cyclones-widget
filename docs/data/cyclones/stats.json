@@ -1,6 +1,6 @@
 {
   "season_name": "2026-27 NA3HL",
-  "last_updated": "2026-12-21T09:57:17.762304+00:00",
+  "last_updated": "2026-12-21T20:07:00.863871+00:00",
   "skaters": [
     {
       "name": "Brayden Myers",
@@ -8,12 +8,12 @@
       "pos": "F",
       "GP": 26,
       "G": 15,
-      "A": 12,
-      "PTS": 27,
+      "A": 11,
+      "PTS": 26,
       "PIM": 16,
       "PPG": 2,
       "GWG": 3,
-      "PTSPG": 1.04
+      "PTSPG": 1
     },
     {
       "name": "Jackson Maddock",
@@ -163,11 +163,11 @@
       "jersey": "23",
       "pos": "F",
       "GP": 22,
-      "G": 1,
-      "A": 7,
+      "G": 2,
+      "A": 6,
       "PTS": 8,
       "PIM": 34,
-      "PPG": 0,
+      "PPG": 1,
       "GWG": 0,
       "PTSPG": 0.36
     },
@@ -185,19 +185,6 @@
       "PTSPG": 0.29
     },
     {
-      "name": "Kaleb Fornetti",
-      "jersey": "5",
-      "pos": "D",
-      "GP": 20,
-      "G": 2,
-      "A": 5,
-      "PTS": 7,
-      "PIM": 16,
-      "PPG": 1,
-      "GWG": 0,
-      "PTSPG": 0.35
-    },
-    {
       "name": "Frank Goodman",
       "jersey": "9",
       "pos": "D",
@@ -211,6 +198,32 @@
       "PTSPG": 0.3
     },
     {
+      "name": "Kaleb Fornetti",
+      "jersey": "5",
+      "pos": "D",
+      "GP": 20,
+      "G": 1,
+      "A": 6,
+      "PTS": 7,
+      "PIM": 16,
+      "PPG": 0,
+      "GWG": 0,
+      "PTSPG": 0.35
+    },
+    {
+      "name": "Colin Sexton",
+      "jersey": "12",
+      "pos": "D",
+      "GP": 23,
+      "G": 1,
+      "A": 5,
+      "PTS": 6,
+      "PIM": 10,
+      "PPG": 0,
+      "GWG": 0,
+      "PTSPG": 0.26
+    },
+    {
       "name": "Cooper Depuydt",
       "jersey": "21",
       "pos": "F",
@@ -222,19 +235,6 @@
       "PPG": 0,
       "GWG": 0,
       "PTSPG": 1
-    },
-    {
-      "name": "Colin Sexton",
-      "jersey": "12",
-      "pos": "D",
-      "GP": 23,
-      "G": 1,
-      "A": 4,
-      "PTS": 5,
-      "PIM": 10,
-      "PPG": 0,
-      "GWG": 0,
-      "PTSPG": 0.22
     },
     {
       "name": "Spencer Bullis",
@@ -281,12 +281,12 @@
       "pos": "D",
       "GP": 6,
       "G": 0,
-      "A": 0,
-      "PTS": 0,
+      "A": 1,
+      "PTS": 1,
       "PIM": 8,
       "PPG": 0,
       "GWG": 0,
-      "PTSPG": 0
+      "PTSPG": 0.17
     }
   ],
   "goalies": [

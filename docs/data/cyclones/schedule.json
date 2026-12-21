@@ -1,6 +1,6 @@
 {
   "season": "2026-27 NA3HL",
-  "last_updated": "2026-12-21T09:57:17.176691+00:00",
+  "last_updated": "2026-12-21T20:07:00.181486+00:00",
   "total_games": 47,
   "games": [
     {
@@ -2410,7 +2410,7 @@
       "our_score": 7,
       "opponent_score": 1,
       "overtime": false,
-      "attendance": 0,
+      "attendance": 700,
       "us": {
         "id": 525857,
         "name": "Wausau Cyclones",
@@ -2455,7 +2455,7 @@
             "clock": "18:34"
           },
           {
-            "name": "Kaleb Fornetti",
+            "name": "Michael Wolfenberg",
             "period": "3",
             "clock": "01:28"
           }
