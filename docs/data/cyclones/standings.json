@@ -1,7 +1,7 @@
 {
   "season_name": "2026-27 NA3HL",
   "division": "Central Division",
-  "last_updated": "2026-12-21T00:53:22.476866+00:00",
+  "last_updated": "2026-12-21T02:56:45.324076+00:00",
   "teams": [
     {
       "rank": 1,
@@ -89,19 +89,19 @@
       "name": "Peoria Mustangs",
       "abbr": "PEO",
       "logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/37c34006-9695-41f7-67e9-47b2dfa6f000/256",
-      "GP": 25,
+      "GP": 26,
       "W": 10,
-      "L": 14,
+      "L": 15,
       "OTL": 1,
       "SOL": 0,
       "PTS": 21,
-      "GF": 89,
-      "GA": 123,
-      "STK": "Won 1",
+      "GF": 92,
+      "GA": 127,
+      "STK": "Lost 1",
       "P10": "2-7-1-0",
-      "record": "10-14-1-0",
+      "record": "10-15-1-0",
       "home_record": "8-8-0-0",
-      "away_record": "2-6-1-0"
+      "away_record": "2-7-1-0"
     },
     {
       "rank": 6,
@@ -129,19 +129,19 @@
       "name": "Fox Cities Forge",
       "abbr": "FCS",
       "logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/8c9f6ea7-077a-4b4a-0c74-2a75b9db8400/256",
-      "GP": 23,
-      "W": 2,
+      "GP": 24,
+      "W": 3,
       "L": 21,
       "OTL": 0,
       "SOL": 0,
-      "PTS": 4,
-      "GF": 35,
-      "GA": 131,
-      "STK": "Lost 11",
-      "P10": "0-10-0-0",
-      "record": "2-21-0-0",
+      "PTS": 6,
+      "GF": 41,
+      "GA": 135,
+      "STK": "Won 1",
+      "P10": "1-9-0-0",
+      "record": "3-21-0-0",
       "home_record": "1-10-0-0",
-      "away_record": "1-11-0-0"
+      "away_record": "2-11-0-0"
     }
   ]
 }
