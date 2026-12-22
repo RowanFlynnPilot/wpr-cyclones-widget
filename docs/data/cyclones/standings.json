@@ -1,7 +1,7 @@
 {
   "season_name": "2026-27 NA3HL",
   "division": "Central Division",
-  "last_updated": "2026-12-22T17:53:04.284969+00:00",
+  "last_updated": "2026-12-22T22:45:39.759601+00:00",
   "teams": [
     {
       "rank": 1,
@@ -69,19 +69,19 @@
       "name": "Wausau Cyclones",
       "abbr": "WAU",
       "logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/f9d1a3da-b412-4865-7f58-a9077981a300/256",
-      "GP": 27,
-      "W": 12,
+      "GP": 28,
+      "W": 13,
       "L": 11,
       "OTL": 3,
       "SOL": 1,
-      "PTS": 28,
-      "GF": 106,
-      "GA": 99,
-      "STK": "Lost 1",
-      "P10": "4-3-2-1",
-      "record": "12-11-3-1",
+      "PTS": 30,
+      "GF": 112,
+      "GA": 100,
+      "STK": "Won 1",
+      "P10": "5-2-2-1",
+      "record": "13-11-3-1",
       "home_record": "5-3-1-0",
-      "away_record": "7-8-2-1"
+      "away_record": "8-8-2-1"
     },
     {
       "rank": 5,
