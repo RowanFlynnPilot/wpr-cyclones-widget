@@ -1,6 +1,6 @@
 {
   "season": "2026-27 NA3HL",
-  "last_updated": "2026-12-21T20:07:00.181486+00:00",
+  "last_updated": "2026-12-22T00:04:57.245364+00:00",
   "total_games": 47,
   "games": [
     {
@@ -296,7 +296,7 @@
         "shots": 31,
         "pp_goals": 1,
         "pp_opportunities": 4,
-        "record": "8-13-3-0"
+        "record": "9-13-3-0"
       }
     },
     {
@@ -391,7 +391,7 @@
         "shots": 25,
         "pp_goals": 0,
         "pp_opportunities": 1,
-        "record": "8-13-3-0"
+        "record": "9-13-3-0"
       }
     },
     {
@@ -499,7 +499,7 @@
         "shots": 45,
         "pp_goals": 1,
         "pp_opportunities": 2,
-        "record": "15-6-2-4"
+        "record": "16-6-2-4"
       }
     },
     {
@@ -582,7 +582,7 @@
         "shots": 31,
         "pp_goals": 0,
         "pp_opportunities": 5,
-        "record": "15-6-2-4"
+        "record": "16-6-2-4"
       }
     },
     {
@@ -670,7 +670,7 @@
         "shots": 21,
         "pp_goals": 0,
         "pp_opportunities": 6,
-        "record": "3-21-0-0"
+        "record": "4-21-0-0"
       }
     },
     {
@@ -773,7 +773,7 @@
         "shots": 22,
         "pp_goals": 1,
         "pp_opportunities": 5,
-        "record": "3-21-0-0"
+        "record": "4-21-0-0"
       }
     },
     {
@@ -881,7 +881,7 @@
         "shots": 31,
         "pp_goals": 1,
         "pp_opportunities": 7,
-        "record": "21-6-1-0"
+        "record": "22-6-1-0"
       }
     },
     {
@@ -1140,7 +1140,7 @@
         "shots": 16,
         "pp_goals": 3,
         "pp_opportunities": 5,
-        "record": "3-21-0-0"
+        "record": "4-21-0-0"
       }
     },
     {
@@ -1238,7 +1238,7 @@
         "shots": 18,
         "pp_goals": 0,
         "pp_opportunities": 9,
-        "record": "3-21-0-0"
+        "record": "4-21-0-0"
       }
     },
     {
@@ -1341,7 +1341,7 @@
         "shots": 29,
         "pp_goals": 0,
         "pp_opportunities": 3,
-        "record": "15-6-2-4"
+        "record": "16-6-2-4"
       }
     },
     {
@@ -1434,7 +1434,7 @@
         "shots": 28,
         "pp_goals": 1,
         "pp_opportunities": 6,
-        "record": "3-21-0-0"
+        "record": "4-21-0-0"
       }
     },
     {
@@ -1537,7 +1537,7 @@
         "shots": 34,
         "pp_goals": 1,
         "pp_opportunities": 3,
-        "record": "15-6-2-4"
+        "record": "16-6-2-4"
       }
     },
     {
@@ -1630,7 +1630,7 @@
         "shots": 27,
         "pp_goals": 2,
         "pp_opportunities": 5,
-        "record": "21-6-1-0"
+        "record": "22-6-1-0"
       }
     },
     {
@@ -1733,7 +1733,7 @@
         "shots": 24,
         "pp_goals": 1,
         "pp_opportunities": 5,
-        "record": "21-6-1-0"
+        "record": "22-6-1-0"
       }
     },
     {
@@ -1848,7 +1848,7 @@
         "shots": 29,
         "pp_goals": 1,
         "pp_opportunities": 3,
-        "record": "8-13-3-0"
+        "record": "9-13-3-0"
       }
     },
     {
@@ -1926,7 +1926,7 @@
         "shots": 19,
         "pp_goals": 1,
         "pp_opportunities": 5,
-        "record": "8-13-3-0"
+        "record": "9-13-3-0"
       }
     },
     {
@@ -2029,7 +2029,7 @@
         "shots": 32,
         "pp_goals": 1,
         "pp_opportunities": 8,
-        "record": "15-6-2-4"
+        "record": "16-6-2-4"
       }
     },
     {
@@ -2117,7 +2117,7 @@
         "shots": 17,
         "pp_goals": 0,
         "pp_opportunities": 4,
-        "record": "15-6-2-4"
+        "record": "16-6-2-4"
       }
     },
     {
@@ -2312,7 +2312,7 @@
         "shots": 20,
         "pp_goals": 1,
         "pp_opportunities": 7,
-        "record": "3-21-0-0"
+        "record": "4-21-0-0"
       }
     },
     {
@@ -2487,7 +2487,7 @@
         "shots": 20,
         "pp_goals": 0,
         "pp_opportunities": 1,
-        "record": "9-16-1-0"
+        "record": "9-17-1-0"
       }
     },
     {
@@ -2501,10 +2501,50 @@
       "opponent_abbr": "SHE",
       "opponent_logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/9b30aeb0-2478-4ff4-00dc-b1cd914ace00/256",
       "location": "NSC Rink 3",
-      "status": "scheduled",
-      "status_code": 0,
+      "status": "in_progress",
+      "status_code": 1,
       "game_type": "regular_season",
-      "broadcast": "NATV"
+      "broadcast": "NATV",
+      "our_score": 0,
+      "opponent_score": 0,
+      "overtime": false,
+      "attendance": 0,
+      "us": {
+        "id": 525857,
+        "name": "Wausau Cyclones",
+        "abbr": "WAU",
+        "logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/f9d1a3da-b412-4865-7f58-a9077981a300/256",
+        "goals": 0,
+        "result": "",
+        "periods": {
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "scorers": [],
+        "shots": 0,
+        "pp_goals": 0,
+        "pp_opportunities": 0,
+        "record": "12-11-2-1"
+      },
+      "them": {
+        "id": 525853,
+        "name": "Sheridan Hawks",
+        "abbr": "SHE",
+        "logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/9b30aeb0-2478-4ff4-00dc-b1cd914ace00/256",
+        "goals": 0,
+        "result": "",
+        "periods": {
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "scorers": [],
+        "shots": 0,
+        "pp_goals": 0,
+        "pp_opportunities": 0,
+        "record": "15-11-2-1"
+      }
     },
     {
       "id": 3223700,
