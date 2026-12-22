@@ -1,6 +1,6 @@
 {
   "season": "2026-27 NA3HL",
-  "last_updated": "2026-12-22T01:03:23.308715+00:00",
+  "last_updated": "2026-12-22T04:41:52.061437+00:00",
   "total_games": 47,
   "games": [
     {
@@ -54,7 +54,7 @@
         "shots": 30,
         "pp_goals": 1,
         "pp_opportunities": 4,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525851,
@@ -113,7 +113,7 @@
         "shots": 37,
         "pp_goals": 5,
         "pp_opportunities": 9,
-        "record": "10-15-1-0"
+        "record": "11-15-1-0"
       }
     },
     {
@@ -168,7 +168,7 @@
         "shots": 32,
         "pp_goals": 2,
         "pp_opportunities": 5,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525851,
@@ -208,7 +208,7 @@
         "shots": 46,
         "pp_goals": 2,
         "pp_opportunities": 5,
-        "record": "10-15-1-0"
+        "record": "11-15-1-0"
       }
     },
     {
@@ -257,7 +257,7 @@
         "shots": 39,
         "pp_goals": 0,
         "pp_opportunities": 0,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525854,
@@ -356,7 +356,7 @@
         "shots": 37,
         "pp_goals": 0,
         "pp_opportunities": 1,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525854,
@@ -445,7 +445,7 @@
         "shots": 23,
         "pp_goals": 2,
         "pp_opportunities": 5,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525852,
@@ -543,7 +543,7 @@
         "shots": 28,
         "pp_goals": 0,
         "pp_opportunities": 3,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525852,
@@ -641,7 +641,7 @@
         "shots": 40,
         "pp_goals": 2,
         "pp_opportunities": 6,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525875,
@@ -739,7 +739,7 @@
         "shots": 49,
         "pp_goals": 3,
         "pp_opportunities": 3,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525875,
@@ -852,7 +852,7 @@
         "shots": 32,
         "pp_goals": 0,
         "pp_opportunities": 3,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525860,
@@ -935,7 +935,7 @@
         "shots": 42,
         "pp_goals": 2,
         "pp_opportunities": 3,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525851,
@@ -964,7 +964,7 @@
         "shots": 28,
         "pp_goals": 0,
         "pp_opportunities": 1,
-        "record": "10-15-1-0"
+        "record": "11-15-1-0"
       }
     },
     {
@@ -1008,7 +1008,7 @@
         "shots": 27,
         "pp_goals": 0,
         "pp_opportunities": 2,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525851,
@@ -1052,7 +1052,7 @@
         "shots": 41,
         "pp_goals": 0,
         "pp_opportunities": 4,
-        "record": "10-15-1-0"
+        "record": "11-15-1-0"
       }
     },
     {
@@ -1101,7 +1101,7 @@
         "shots": 41,
         "pp_goals": 1,
         "pp_opportunities": 4,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525875,
@@ -1214,7 +1214,7 @@
         "shots": 45,
         "pp_goals": 1,
         "pp_opportunities": 5,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525875,
@@ -1312,7 +1312,7 @@
         "shots": 46,
         "pp_goals": 5,
         "pp_opportunities": 9,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525852,
@@ -1410,7 +1410,7 @@
         "shots": 67,
         "pp_goals": 0,
         "pp_opportunities": 5,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525875,
@@ -1493,7 +1493,7 @@
         "shots": 40,
         "pp_goals": 0,
         "pp_opportunities": 5,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525852,
@@ -1581,7 +1581,7 @@
         "shots": 14,
         "pp_goals": 0,
         "pp_opportunities": 2,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525860,
@@ -1689,7 +1689,7 @@
         "shots": 34,
         "pp_goals": 1,
         "pp_opportunities": 8,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525860,
@@ -1798,7 +1798,7 @@
         "shots": 57,
         "pp_goals": 2,
         "pp_opportunities": 6,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525854,
@@ -1902,7 +1902,7 @@
         "shots": 37,
         "pp_goals": 0,
         "pp_opportunities": 7,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525854,
@@ -1985,7 +1985,7 @@
         "shots": 44,
         "pp_goals": 1,
         "pp_opportunities": 5,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525852,
@@ -2093,7 +2093,7 @@
         "shots": 32,
         "pp_goals": 1,
         "pp_opportunities": 9,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525852,
@@ -2178,7 +2178,7 @@
         "shots": 35,
         "pp_goals": 0,
         "pp_opportunities": 2,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525847,
@@ -2224,7 +2224,7 @@
         "shots": 43,
         "pp_goals": 0,
         "pp_opportunities": 5,
-        "record": "21-1-1-1"
+        "record": "22-1-1-1"
       }
     },
     {
@@ -2283,7 +2283,7 @@
         "shots": 39,
         "pp_goals": 1,
         "pp_opportunities": 7,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525875,
@@ -2350,7 +2350,7 @@
         "shots": 31,
         "pp_goals": 0,
         "pp_opportunities": 2,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525847,
@@ -2389,7 +2389,7 @@
         "shots": 29,
         "pp_goals": 2,
         "pp_opportunities": 4,
-        "record": "21-1-1-1"
+        "record": "22-1-1-1"
       }
     },
     {
@@ -2463,7 +2463,7 @@
         "shots": 68,
         "pp_goals": 2,
         "pp_opportunities": 3,
-        "record": "12-11-2-1"
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525876,
@@ -2501,49 +2501,108 @@
       "opponent_abbr": "SHE",
       "opponent_logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/9b30aeb0-2478-4ff4-00dc-b1cd914ace00/256",
       "location": "NSC Rink 3",
-      "status": "in_progress",
-      "status_code": 1,
+      "status": "final",
+      "status_code": 2,
       "game_type": "regular_season",
       "broadcast": "NATV",
-      "our_score": 0,
-      "opponent_score": 0,
-      "overtime": false,
+      "our_score": 5,
+      "opponent_score": 6,
+      "overtime": true,
       "attendance": 0,
       "us": {
         "id": 525857,
         "name": "Wausau Cyclones",
         "abbr": "WAU",
         "logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/f9d1a3da-b412-4865-7f58-a9077981a300/256",
-        "goals": 0,
-        "result": "",
+        "goals": 5,
+        "result": "L",
         "periods": {
-          "1": 0,
-          "2": 0,
-          "3": 0
+          "1": 2,
+          "2": 3,
+          "3": 0,
+          "ot_1": 0
         },
-        "scorers": [],
-        "shots": 0,
+        "scorers": [
+          {
+            "name": "Maksim Salienko",
+            "period": "1",
+            "clock": "19:38"
+          },
+          {
+            "name": "Nate Spencer",
+            "period": "1",
+            "clock": "09:46"
+          },
+          {
+            "name": "Jacob Maxon",
+            "period": "2",
+            "clock": "19:19"
+          },
+          {
+            "name": "Jacob Maxon",
+            "period": "2",
+            "clock": "14:30"
+          },
+          {
+            "name": "Kaleb Fornetti",
+            "period": "2",
+            "clock": "07:44"
+          }
+        ],
+        "shots": 47,
         "pp_goals": 0,
-        "pp_opportunities": 0,
-        "record": "12-11-2-1"
+        "pp_opportunities": 6,
+        "record": "12-11-3-1"
       },
       "them": {
         "id": 525853,
         "name": "Sheridan Hawks",
         "abbr": "SHE",
         "logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/9b30aeb0-2478-4ff4-00dc-b1cd914ace00/256",
-        "goals": 0,
-        "result": "",
+        "goals": 6,
+        "result": "W",
         "periods": {
-          "1": 0,
-          "2": 0,
-          "3": 0
+          "1": 1,
+          "2": 2,
+          "3": 2,
+          "ot_1": 1
         },
-        "scorers": [],
-        "shots": 0,
-        "pp_goals": 0,
-        "pp_opportunities": 0,
-        "record": "15-11-2-1"
+        "scorers": [
+          {
+            "name": "Max Krueger",
+            "period": "1",
+            "clock": "00:46"
+          },
+          {
+            "name": "Caden Gleason",
+            "period": "2",
+            "clock": "19:08"
+          },
+          {
+            "name": "Caden Gleason",
+            "period": "2",
+            "clock": "04:23"
+          },
+          {
+            "name": "Max Krueger",
+            "period": "3",
+            "clock": "14:44"
+          },
+          {
+            "name": "Luke Lebens",
+            "period": "3",
+            "clock": "13:07"
+          },
+          {
+            "name": "Rex Rider",
+            "period": "ot_1",
+            "clock": "00:03"
+          }
+        ],
+        "shots": 31,
+        "pp_goals": 3,
+        "pp_opportunities": 8,
+        "record": "16-11-2-1"
       }
     },
     {
