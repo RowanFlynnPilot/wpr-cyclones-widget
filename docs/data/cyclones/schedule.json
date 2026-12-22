@@ -1,6 +1,6 @@
 {
   "season": "2026-27 NA3HL",
-  "last_updated": "2026-12-22T12:16:21.973101+00:00",
+  "last_updated": "2026-12-22T17:53:04.046452+00:00",
   "total_games": 47,
   "games": [
     {
@@ -296,7 +296,7 @@
         "shots": 31,
         "pp_goals": 1,
         "pp_opportunities": 4,
-        "record": "9-13-3-0"
+        "record": "10-13-3-0"
       }
     },
     {
@@ -391,7 +391,7 @@
         "shots": 25,
         "pp_goals": 0,
         "pp_opportunities": 1,
-        "record": "9-13-3-0"
+        "record": "10-13-3-0"
       }
     },
     {
@@ -670,7 +670,7 @@
         "shots": 21,
         "pp_goals": 0,
         "pp_opportunities": 6,
-        "record": "4-21-0-0"
+        "record": "5-21-0-0"
       }
     },
     {
@@ -773,7 +773,7 @@
         "shots": 22,
         "pp_goals": 1,
         "pp_opportunities": 5,
-        "record": "4-21-0-0"
+        "record": "5-21-0-0"
       }
     },
     {
@@ -1140,7 +1140,7 @@
         "shots": 16,
         "pp_goals": 3,
         "pp_opportunities": 5,
-        "record": "4-21-0-0"
+        "record": "5-21-0-0"
       }
     },
     {
@@ -1238,7 +1238,7 @@
         "shots": 18,
         "pp_goals": 0,
         "pp_opportunities": 9,
-        "record": "4-21-0-0"
+        "record": "5-21-0-0"
       }
     },
     {
@@ -1434,7 +1434,7 @@
         "shots": 28,
         "pp_goals": 1,
         "pp_opportunities": 6,
-        "record": "4-21-0-0"
+        "record": "5-21-0-0"
       }
     },
     {
@@ -1848,7 +1848,7 @@
         "shots": 29,
         "pp_goals": 1,
         "pp_opportunities": 3,
-        "record": "9-13-3-0"
+        "record": "10-13-3-0"
       }
     },
     {
@@ -1926,7 +1926,7 @@
         "shots": 19,
         "pp_goals": 1,
         "pp_opportunities": 5,
-        "record": "9-13-3-0"
+        "record": "10-13-3-0"
       }
     },
     {
@@ -2312,7 +2312,7 @@
         "shots": 20,
         "pp_goals": 1,
         "pp_opportunities": 7,
-        "record": "4-21-0-0"
+        "record": "5-21-0-0"
       }
     },
     {
@@ -2487,7 +2487,7 @@
         "shots": 20,
         "pp_goals": 0,
         "pp_opportunities": 1,
-        "record": "9-17-1-0"
+        "record": "9-18-1-0"
       }
     },
     {
@@ -2551,7 +2551,7 @@
         ],
         "shots": 47,
         "pp_goals": 0,
-        "pp_opportunities": 6,
+        "pp_opportunities": 7,
         "record": "12-11-3-1"
       },
       "them": {
@@ -2616,10 +2616,50 @@
       "opponent_abbr": "GFS",
       "opponent_logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/67bf147d-4848-4349-1c77-1749fb8b6900/256",
       "location": "NSC Rink 5",
-      "status": "scheduled",
-      "status_code": 0,
+      "status": "in_progress",
+      "status_code": 1,
       "game_type": "regular_season",
-      "broadcast": "NATV"
+      "broadcast": "NATV",
+      "our_score": 0,
+      "opponent_score": 0,
+      "overtime": false,
+      "attendance": 0,
+      "us": {
+        "id": 525857,
+        "name": "Wausau Cyclones",
+        "abbr": "WAU",
+        "logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/f9d1a3da-b412-4865-7f58-a9077981a300/256",
+        "goals": 0,
+        "result": "",
+        "periods": {
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "scorers": [],
+        "shots": 0,
+        "pp_goals": 0,
+        "pp_opportunities": 0,
+        "record": "12-11-3-1"
+      },
+      "them": {
+        "id": 525842,
+        "name": "Great Falls Americans",
+        "abbr": "GFS",
+        "logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/67bf147d-4848-4349-1c77-1749fb8b6900/256",
+        "goals": 0,
+        "result": "",
+        "periods": {
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "scorers": [],
+        "shots": 0,
+        "pp_goals": 0,
+        "pp_opportunities": 0,
+        "record": "13-12-0-2"
+      }
     },
     {
       "id": 2917862,

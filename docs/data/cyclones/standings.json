@@ -1,7 +1,7 @@
 {
   "season_name": "2026-27 NA3HL",
   "division": "Central Division",
-  "last_updated": "2026-12-22T12:16:22.207674+00:00",
+  "last_updated": "2026-12-22T17:53:04.284969+00:00",
   "teams": [
     {
       "rank": 1,
@@ -85,6 +85,26 @@
     },
     {
       "rank": 5,
+      "team_id": 525854,
+      "name": "St. Louis Jr. Blues",
+      "abbr": "STL",
+      "logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/9c0f087d-317e-470b-70e4-ec17776c0000/256",
+      "GP": 26,
+      "W": 10,
+      "L": 13,
+      "OTL": 3,
+      "SOL": 0,
+      "PTS": 23,
+      "GF": 79,
+      "GA": 108,
+      "STK": "Won 3",
+      "P10": "6-4-0-0",
+      "record": "10-13-3-0",
+      "home_record": "7-8-3-0",
+      "away_record": "3-5-0-0"
+    },
+    {
+      "rank": 6,
       "team_id": 525851,
       "name": "Peoria Mustangs",
       "abbr": "PEO",
@@ -104,44 +124,24 @@
       "away_record": "2-7-1-0"
     },
     {
-      "rank": 6,
-      "team_id": 525854,
-      "name": "St. Louis Jr. Blues",
-      "abbr": "STL",
-      "logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/9c0f087d-317e-470b-70e4-ec17776c0000/256",
-      "GP": 25,
-      "W": 9,
-      "L": 13,
-      "OTL": 3,
-      "SOL": 0,
-      "PTS": 21,
-      "GF": 74,
-      "GA": 104,
-      "STK": "Won 2",
-      "P10": "5-5-0-0",
-      "record": "9-13-3-0",
-      "home_record": "6-8-3-0",
-      "away_record": "3-5-0-0"
-    },
-    {
       "rank": 7,
       "team_id": 525875,
       "name": "Fox Cities Forge",
       "abbr": "FCS",
       "logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/8c9f6ea7-077a-4b4a-0c74-2a75b9db8400/256",
-      "GP": 25,
-      "W": 4,
+      "GP": 26,
+      "W": 5,
       "L": 21,
       "OTL": 0,
       "SOL": 0,
-      "PTS": 8,
-      "GF": 49,
+      "PTS": 10,
+      "GF": 57,
       "GA": 136,
-      "STK": "Won 2",
-      "P10": "2-8-0-0",
-      "record": "4-21-0-0",
+      "STK": "Won 3",
+      "P10": "3-7-0-0",
+      "record": "5-21-0-0",
       "home_record": "2-10-0-0",
-      "away_record": "2-11-0-0"
+      "away_record": "3-11-0-0"
     }
   ]
 }

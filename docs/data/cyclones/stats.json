@@ -1,6 +1,6 @@
 {
   "season_name": "2026-27 NA3HL",
-  "last_updated": "2026-12-22T12:16:22.637462+00:00",
+  "last_updated": "2026-12-22T17:53:04.711063+00:00",
   "skaters": [
     {
       "name": "Brayden Myers",
@@ -21,12 +21,12 @@
       "pos": "F",
       "GP": 24,
       "G": 8,
-      "A": 18,
-      "PTS": 26,
+      "A": 17,
+      "PTS": 25,
       "PIM": 8,
       "PPG": 3,
       "GWG": 1,
-      "PTSPG": 1.08
+      "PTSPG": 1.04
     },
     {
       "name": "Maksim Salienko",
@@ -60,12 +60,12 @@
       "pos": "D",
       "GP": 23,
       "G": 6,
-      "A": 15,
-      "PTS": 21,
+      "A": 16,
+      "PTS": 22,
       "PIM": 16,
       "PPG": 2,
       "GWG": 0,
-      "PTSPG": 0.91
+      "PTSPG": 0.96
     },
     {
       "name": "Gabe Field",
@@ -81,6 +81,19 @@
       "PTSPG": 0.81
     },
     {
+      "name": "Nate Spencer",
+      "jersey": "24",
+      "pos": "F",
+      "GP": 27,
+      "G": 6,
+      "A": 11,
+      "PTS": 17,
+      "PIM": 16,
+      "PPG": 2,
+      "GWG": 1,
+      "PTSPG": 0.63
+    },
+    {
       "name": "Jacob Maxon",
       "jersey": "20",
       "pos": "F",
@@ -91,19 +104,6 @@
       "PIM": 16,
       "PPG": 4,
       "GWG": 0,
-      "PTSPG": 0.59
-    },
-    {
-      "name": "Nate Spencer",
-      "jersey": "24",
-      "pos": "F",
-      "GP": 27,
-      "G": 6,
-      "A": 10,
-      "PTS": 16,
-      "PIM": 16,
-      "PPG": 2,
-      "GWG": 1,
       "PTSPG": 0.59
     },
     {
@@ -133,19 +133,6 @@
       "PTSPG": 0.56
     },
     {
-      "name": "Bryton Thaxton",
-      "jersey": "15",
-      "pos": "F",
-      "GP": 27,
-      "G": 5,
-      "A": 7,
-      "PTS": 12,
-      "PIM": 32,
-      "PPG": 1,
-      "GWG": 0,
-      "PTSPG": 0.44
-    },
-    {
       "name": "Alec Mellon",
       "jersey": "14",
       "pos": "D",
@@ -157,6 +144,19 @@
       "PPG": 1,
       "GWG": 0,
       "PTSPG": 0.44
+    },
+    {
+      "name": "Bryton Thaxton",
+      "jersey": "15",
+      "pos": "F",
+      "GP": 27,
+      "G": 5,
+      "A": 6,
+      "PTS": 11,
+      "PIM": 32,
+      "PPG": 1,
+      "GWG": 0,
+      "PTSPG": 0.41
     },
     {
       "name": "Kaleb Fornetti",
@@ -242,12 +242,12 @@
       "pos": "D",
       "GP": 9,
       "G": 1,
-      "A": 3,
-      "PTS": 4,
+      "A": 4,
+      "PTS": 5,
       "PIM": 21,
       "PPG": 0,
       "GWG": 0,
-      "PTSPG": 0.44
+      "PTSPG": 0.56
     },
     {
       "name": "Colton Knutsen",
