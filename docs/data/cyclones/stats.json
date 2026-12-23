@@ -1,6 +1,6 @@
 {
   "season_name": "2026-27 NA3HL",
-  "last_updated": "2026-12-23T03:53:25.533259+00:00",
+  "last_updated": "2026-12-23T11:01:31.862227+00:00",
   "skaters": [
     {
       "name": "Brayden Myers",
@@ -16,6 +16,19 @@
       "PTSPG": 0.96
     },
     {
+      "name": "Maksim Salienko",
+      "jersey": "28",
+      "pos": "F",
+      "GP": 26,
+      "G": 10,
+      "A": 16,
+      "PTS": 26,
+      "PIM": 20,
+      "PPG": 3,
+      "GWG": 4,
+      "PTSPG": 1
+    },
+    {
       "name": "Jackson Maddock",
       "jersey": "27",
       "pos": "F",
@@ -27,19 +40,6 @@
       "PPG": 3,
       "GWG": 1,
       "PTSPG": 1.04
-    },
-    {
-      "name": "Maksim Salienko",
-      "jersey": "28",
-      "pos": "F",
-      "GP": 26,
-      "G": 10,
-      "A": 15,
-      "PTS": 25,
-      "PIM": 20,
-      "PPG": 3,
-      "GWG": 4,
-      "PTSPG": 0.96
     },
     {
       "name": "Gabe Field",
@@ -86,12 +86,12 @@
       "pos": "F",
       "GP": 28,
       "G": 7,
-      "A": 12,
-      "PTS": 19,
+      "A": 11,
+      "PTS": 18,
       "PIM": 16,
       "PPG": 2,
       "GWG": 1,
-      "PTSPG": 0.68
+      "PTSPG": 0.64
     },
     {
       "name": "Jacob Maxon",
