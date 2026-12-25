@@ -1,19 +1,19 @@
 {
   "season_name": "2026-27 NA3HL",
-  "last_updated": "2026-12-24T23:17:31.802273+00:00",
+  "last_updated": "2026-12-25T03:14:29.651949+00:00",
   "skaters": [
     {
       "name": "Brayden Myers",
       "jersey": "22",
       "pos": "F",
       "GP": 28,
-      "G": 15,
+      "G": 16,
       "A": 12,
-      "PTS": 27,
+      "PTS": 28,
       "PIM": 16,
       "PPG": 2,
       "GWG": 3,
-      "PTSPG": 0.96
+      "PTSPG": 1
     },
     {
       "name": "Maksim Salienko",
@@ -85,13 +85,13 @@
       "jersey": "24",
       "pos": "F",
       "GP": 28,
-      "G": 7,
+      "G": 8,
       "A": 11,
-      "PTS": 18,
+      "PTS": 19,
       "PIM": 16,
       "PPG": 2,
       "GWG": 1,
-      "PTSPG": 0.64
+      "PTSPG": 0.68
     },
     {
       "name": "Jacob Maxon",
@@ -112,12 +112,12 @@
       "pos": "F",
       "GP": 26,
       "G": 4,
-      "A": 11,
-      "PTS": 15,
+      "A": 12,
+      "PTS": 16,
       "PIM": 18,
       "PPG": 0,
       "GWG": 0,
-      "PTSPG": 0.58
+      "PTSPG": 0.62
     },
     {
       "name": "Brady Schutte",
@@ -176,26 +176,13 @@
       "jersey": "21",
       "pos": "F",
       "GP": 6,
-      "G": 3,
-      "A": 5,
+      "G": 2,
+      "A": 6,
       "PTS": 8,
       "PIM": 24,
       "PPG": 0,
       "GWG": 0,
       "PTSPG": 1.33
-    },
-    {
-      "name": "Sean Hall",
-      "jersey": "11",
-      "pos": "D",
-      "GP": 26,
-      "G": 3,
-      "A": 5,
-      "PTS": 8,
-      "PIM": 22,
-      "PPG": 0,
-      "GWG": 0,
-      "PTSPG": 0.31
     },
     {
       "name": "Michael Wolfenberg",
@@ -209,6 +196,19 @@
       "PPG": 1,
       "GWG": 0,
       "PTSPG": 0.33
+    },
+    {
+      "name": "Sean Hall",
+      "jersey": "11",
+      "pos": "D",
+      "GP": 26,
+      "G": 3,
+      "A": 4,
+      "PTS": 7,
+      "PIM": 22,
+      "PPG": 0,
+      "GWG": 0,
+      "PTSPG": 0.27
     },
     {
       "name": "Frank Goodman",
@@ -241,13 +241,13 @@
       "jersey": "25",
       "pos": "D",
       "GP": 10,
-      "G": 2,
+      "G": 1,
       "A": 4,
-      "PTS": 6,
+      "PTS": 5,
       "PIM": 23,
       "PPG": 0,
       "GWG": 0,
-      "PTSPG": 0.6
+      "PTSPG": 0.5
     },
     {
       "name": "Colton Knutsen",
