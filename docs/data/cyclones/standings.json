@@ -1,7 +1,7 @@
 {
   "season_name": "2026-27 NA3HL",
   "division": "Central Division",
-  "last_updated": "2026-12-31T23:55:53.321088+00:00",
+  "last_updated": "2027-01-01T04:25:44.445864+00:00",
   "teams": [
     {
       "rank": 1,
@@ -29,19 +29,19 @@
       "name": "Wisconsin Woodsmen",
       "abbr": "WIS",
       "logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/112b08d7-9b8b-4a73-5640-cbef70d52500/256",
-      "GP": 30,
-      "W": 22,
+      "GP": 31,
+      "W": 23,
       "L": 6,
       "OTL": 2,
       "SOL": 0,
-      "PTS": 46,
-      "GF": 127,
+      "PTS": 48,
+      "GF": 130,
       "GA": 85,
-      "STK": "Lost 1",
+      "STK": "Won 1",
       "P10": "7-2-1-0",
-      "record": "22-6-2-0",
+      "record": "23-6-2-0",
       "home_record": "13-2-1-0",
-      "away_record": "9-4-1-0"
+      "away_record": "10-4-1-0"
     },
     {
       "rank": 3,
@@ -129,18 +129,18 @@
       "name": "Fox Cities Forge",
       "abbr": "FCS",
       "logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/8c9f6ea7-077a-4b4a-0c74-2a75b9db8400/256",
-      "GP": 26,
+      "GP": 27,
       "W": 5,
-      "L": 21,
+      "L": 22,
       "OTL": 0,
       "SOL": 0,
       "PTS": 10,
       "GF": 57,
-      "GA": 136,
-      "STK": "Won 3",
+      "GA": 139,
+      "STK": "Lost 1",
       "P10": "3-7-0-0",
-      "record": "5-21-0-0",
-      "home_record": "2-10-0-0",
+      "record": "5-22-0-0",
+      "home_record": "2-11-0-0",
       "away_record": "3-11-0-0"
     }
   ]
